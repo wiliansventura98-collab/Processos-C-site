@@ -1558,7 +1558,8 @@ const clone = o => JSON.parse(JSON.stringify(o));
 const uid = () => Math.random().toString(36).slice(2,9);
 function matCard(m){
   const files=(m.arquivos||[]).map(a=>`<button type="button" class="mf" data-dl="${esc(a.url)}" data-fn="${esc(a.nome||a.url.split('/').pop())}">${esc(a.t)} ↓</button>`).join('');
-  return `<div class="matc"><a class="mm" href="${esc(m.url||((m.arquivos||[])[0]||{}).url||'#')}" target="_blank" rel="noopener"><b>${esc(m.titulo)}</b><span>${esc(m.tipo||'')}${m.obs?' · '+esc(m.obs):''}</span></a>${files?`<div class="mfs">${files}</div>`:''}</div>`;
+  const inner=`<b>${esc(m.titulo)}</b><span>${esc(m.tipo||'')}${m.obs?' · '+esc(m.obs):''}</span>`;
+  return `<div class="matc">${m.url?`<a class="mm" href="${esc(m.url)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="mm">${inner}</div>`}${files?`<div class="mfs">${files}</div>`:''}</div>`;
 }
 function etapaWhen(x){
   if(!x.inicio) return '';
