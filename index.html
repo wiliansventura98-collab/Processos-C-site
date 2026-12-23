@@ -1474,6 +1474,56 @@ h1{font:800 38px/1 var(--display);font-variation-settings:"wdth" 82;letter-spaci
 .rs-g,.lgroup,.gtitle,.mside h4,.sec h4,.et-sub,legend{font-size:13.5px!important;font-weight:700!important;color:var(--ink)!important}
 .facts div span,.rtab th,th,.dow{font-size:12.5px!important;font-weight:600!important;color:var(--ink3)!important}
 .sec h4{font-family:var(--display)!important;font-size:15px!important;border-bottom:1px solid var(--ink);padding-bottom:6px}
+/* avaliação */
+.av-bar{display:flex;gap:3px;border-radius:6px;overflow:hidden;min-height:64px}
+.av-bar>div{color:#fff;padding:8px 10px;display:flex;flex-direction:column;justify-content:space-between;min-width:0}
+.av-bar b{font-size:20px;font-weight:800;line-height:1;font-stretch:80%}
+.av-bar span{font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.av-bar em{font-style:normal;font-size:11.5px;opacity:.9}
+.av-form{margin:10px 0 6px;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
+.av-mins{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2)}
+.av-mins span{display:inline-flex;align-items:center;gap:6px}.av-mins i{width:10px;height:10px;border-radius:2px;display:inline-block}
+.av-mins .fin{font-weight:700;color:var(--ink)}
+.av-sim{display:grid;grid-template-columns:1fr 180px;gap:12px;align-items:stretch}
+.av-simin{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.av-simin label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--ink2)}
+.av-simin input{border:1px solid var(--line2);border-radius:6px;padding:7px 9px;font:inherit;font-size:15px;background:var(--surface);color:var(--ink)}
+.av-simout{border:1px dashed var(--line2);border-radius:6px;padding:10px;font-size:12.5px;color:var(--ink2);display:flex;flex-direction:column;justify-content:center;gap:4px}
+.av-simout b{font-size:34px;line-height:1;font-stretch:80%;color:var(--ink)}
+.av-simout.ok{border-style:solid;border-color:var(--ok)}.av-simout.ok span{color:var(--ok);font-weight:700}
+.av-simout.bad{border-style:solid;border-color:var(--danger)}.av-simout.bad span{color:var(--danger);font-weight:600}
+.av-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.av-doc{border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--surface)}
+.av-dh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.av-dh b{font-size:15px}
+.av-pb{color:#fff;font-size:11px;font-weight:700;padding:2px 7px;border-radius:99px;white-space:nowrap}
+.av-dl{font-size:12.5px;color:var(--ink2);margin-top:2px}.av-dp{font-size:12.5px;font-weight:700;margin-top:4px}
+.av-doc p{font-size:13px;color:var(--ink2);margin:6px 0 8px;line-height:1.45}
+.av-prog{height:4px;background:var(--line);border-radius:2px;overflow:hidden;margin:6px 0}.av-prog i{display:block;height:100%;background:var(--ok)}
+.av-prova{border-left:4px solid var(--pc);padding:4px 0 14px 14px;margin:14px 0;border-bottom:1px dashed var(--line)}
+.av-prova:last-child{border-bottom:0}
+.av-ph{display:flex;gap:12px;align-items:center}
+.av-id{width:34px;height:34px;border-radius:6px;background:var(--pc);color:#fff;font-weight:800;display:grid;place-items:center;flex:none}
+.av-ph>div:nth-child(2){flex:1;min-width:0}.av-ph b{display:block;font-size:16px}.av-ph small{color:var(--ink2);font-size:12.5px}
+.av-pk{display:flex;gap:10px;font-size:12.5px;color:var(--ink2)}.av-pk b{color:var(--ink);font-size:15px}
+.av-fmt{font-size:13.5px;line-height:1.5;margin:8px 0}
+.av-uses{font-size:12.5px;color:var(--ink2);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.av-uses span{border:1px solid var(--line2);border-radius:99px;padding:1px 8px;color:var(--ink)}
+.av-rg{font-size:12px;font-weight:700;margin:8px 0 2px;color:var(--ink2)}
+.av-rr{display:grid;grid-template-columns:minmax(0,1fr) 120px 34px;gap:10px;align-items:center;font-size:13px;padding:3px 0}
+.av-rbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}.av-rbar i{display:block;height:100%}
+.av-rr b{text-align:right;font-variant-numeric:tabular-nums}
+.av-obs{font-size:12.5px;color:var(--ink2);margin-top:6px}
+.av-cvg{margin:10px 0}
+.av-cvgh{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:4px;margin-bottom:4px}
+.av-cvgh span{font-size:12.5px;color:var(--ink2)}
+.av-cvi{display:grid;grid-template-columns:18px 22px minmax(0,1fr) auto;gap:8px;align-items:start;font-size:13px;padding:5px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.av-cvi .n{color:var(--ink3);font-variant-numeric:tabular-nums;text-align:right}
+.av-cvi.done .t{color:var(--ink3)}
+.av-cvi.todo .t{font-style:italic;color:var(--ink2)}
+.av-cvi .rel{font-size:11px;padding:1px 7px;border-radius:99px;white-space:nowrap;background:var(--surface2);color:var(--ink2)}
+.av-cvi .r-alta{background:#e3efe6;color:var(--veg)}.av-cvi .r-completar{background:#fbeee0;color:var(--warn)}
+@media (max-width:720px){.av-docs{grid-template-columns:1fr}.av-sim{grid-template-columns:1fr}.av-rr{grid-template-columns:minmax(0,1fr) 70px 30px}.av-bar span{display:none}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 </head>
@@ -2222,6 +2272,54 @@ function loadQB(id){ if(QB[id]) return; QB[id]={loading:true}; fetch('q/'+id+'.j
 function openDrawer(id){ if(openId!==id){ drawerTab='geral'; refFilter='todas'; qMat='todas'; qShow='todas' } openId=id; const c=items.find(x=>x.id===id); if(c) renderDrawer(c) }
 function closeLayer(){ openId=null; $('#layer').innerHTML='' }
 const refKey=t=>norm(t).replace(/\s*\((?:está|não está|nao esta)[^)]*\)\s*$/,'').replace(/[^a-z0-9]+/g,' ').trim();
+// ---------- Avaliação (pesos, rubricas, documentos) ----------
+const AVC={I:'#8793a0',II:'#2c6aad',III:'#3d7c52',IV:'#b9874f'};
+function avNum(v){ return (Math.round(v*100)/100).toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:2}) }
+function avSheet(c){
+  const A=c.avaliacao; if(!A) return '';
+  const P=A.provas||[], tot=P.reduce((s,p)=>s+p.peso,0)||10;
+  const bar=`<div class="av-bar">${P.map(p=>`<div style="flex:${p.peso};background:${AVC[p.id]}"><b>${p.id}</b><span>${esc(p.nome)}</span><em>×${p.peso} · ${Math.round(100*p.peso/tot)}%</em></div>`).join('')}</div>`;
+  const mins=A.minimos||{};
+  const minRow=`<div class="av-mins">${P.map(p=>`<span><i style="background:${AVC[p.id]}"></i>${p.id} ${p.minimo!=null?'mín. '+avNum(p.minimo):'sem mínimo'}</span>`).join('')}${mins.final!=null?`<span class="fin">Média final mín. ${avNum(mins.final)}</span>`:''}</div>`;
+  const sim=`<div class="av-sim"><div class="av-simin">${P.map(p=>`<label><span>${p.id} · ${esc(p.nome)}</span><input type="number" min="0" max="10" step="0.1" data-avsim="${p.id}" placeholder="0–10"></label>`).join('')}</div><div class="av-simout" id="avSimOut">Digite notas de 0 a 10 para simular a nota final.</div></div>`;
+  const D=A.documentos||[];
+  const docs=D.map((x,di)=>{ const k=x.check||[], n=k.filter(z=>z.feito).length; const pct=k.length?Math.round(100*n/k.length):0;
+    const mats=(c.materiais||[]).filter(m=>m.doc===x.id);
+    return `<div class="av-doc"><div class="av-dh"><b>${esc(x.nome)}</b>${x.prova?`<span class="av-pb" style="background:${AVC[x.prova]}">Prova ${x.prova}</span>`:''}</div>
+      <div class="av-dl">${esc(x.limite||'')}</div><div class="av-dp">${esc(x.peso||'')}</div><p>${esc(x.oque||'')}</p>
+      ${mats.length?`<div class="mat-links">${mats.map(m=>matCard(m)).join('')}</div>`:''}
+      ${k.length?`<div class="av-prog"><i style="width:${pct}%"></i></div><div class="et-chk">${k.map((z,ci)=>`<label class="${z.feito?'done':''}"><input type="checkbox" data-avchk="${di}|${ci}" ${z.feito?'checked':''}><span>${esc(z.t)}</span></label>`).join('')}</div>`:''}</div>` }).join('');
+  const docName=id=>(D.find(x=>x.id===id)||{}).nome||id;
+  const provas=P.map(p=>{ let g=null;
+    const rub=(p.rubrica||[]).map(r=>{ let h=''; if(r.g&&r.g!==g){ h=`<div class="av-rg">${esc(r.g)}</div>`; g=r.g }
+      return h+`<div class="av-rr"><span>${esc(r.t)}</span><div class="av-rbar"><i style="width:${r.pts*10}%;background:${AVC[p.id]}"></i></div><b>${avNum(r.pts)}</b></div>` }).join('');
+    return `<div class="av-prova" style="--pc:${AVC[p.id]}"><div class="av-ph"><span class="av-id">${p.id}</span><div><b>${esc(p.nome)}</b><small>${esc(p.carater)}</small></div><div class="av-pk"><span>peso <b>${p.peso}</b></span><span>${p.minimo!=null?'mínimo <b>'+avNum(p.minimo)+'</b>':'sem nota mínima'}</span></div></div>
+      <p class="av-fmt">${esc(p.formato)}</p>${(p.usa&&p.usa.length)?`<div class="av-uses">Usa: ${p.usa.map(u=>`<span>${esc(docName(u))}</span>`).join('')}</div>`:''}
+      <div class="et-sub">O que a banca pontua (0 a 10)</div><div class="av-rub">${rub}</div>${p.rubricaObs?`<div class="av-obs">${esc(p.rubricaObs)}</div>`:''}
+      ${(p.dicas&&p.dicas.length)?`<div class="et-sub">Como ganhar pontos</div><ul class="et-recs">${p.dicas.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}</div>` }).join('');
+  const CV=A.curriculo||[]; const TETO={'Produção':6,'Didática':3,'Técnico-profissional':1};
+  let cvh=''; ['Produção','Didática','Técnico-profissional'].forEach(gn=>{ const it=CV.map((x,i)=>({x,i})).filter(o=>o.x.g===gn); if(!it.length) return;
+    const ok=it.filter(o=>o.x.feito).length;
+    cvh+=`<div class="av-cvg"><div class="av-cvgh"><b>${gn}</b><span>${it.length} itens · teto ${TETO[gn]} ponto${TETO[gn]>1?'s':''} · ${ok} com comprovante</span></div>${it.map(({x,i})=>`<label class="av-cvi ${x.feito?'done':''} ${x.rel==='completar'?'todo':''}"><input type="checkbox" data-avcv="${i}" ${x.feito?'checked':''} title="Comprovante separado"><span class="n">${i+1}</span><span class="t">${esc(x.t)}</span><span class="rel r-${esc(x.rel||'')}">${x.rel==='completar'?'completar':'relação '+esc(x.rel||'')}</span></label>`).join('')}</div>` });
+  return `<section class="card sec av-top"><h4>Como a nota é calculada</h4><p class="muted" style="margin:4px 0 12px">${esc(A.resumo||'')}</p>${bar}<div class="av-form">${esc(A.formula||'')}</div>${minRow}
+      ${A.alerta?`<div class="et-alert" style="margin-top:12px">${esc(A.alerta)}</div>`:''}
+      <div class="et-sub">Simulador</div>${sim}</section>
+    <section class="card sec"><h4>O que você entrega na inscrição e onde cada documento pesa</h4><div class="av-docs">${docs}</div></section>
+    <section class="card sec"><h4>As quatro provas</h4>${provas}</section>
+    ${CV.length?`<section class="card sec"><h4>Rascunho da listagem dos 30 itens <span class="muted" style="font-weight:500">${CV.length}/30 · marque quando o comprovante estiver separado</span></h4>${cvh}<div class="av-obs">Copie para o modelo .xlsx oficial da UFABC. Os itens “completar” precisam vir do seu Lattes, priorizando textos sobre território, conflito e formação territorial.</div></section>`:''}
+    ${A.fonte?`<div class="muted" style="font-size:12.5px;padding:0 4px 8px">Fonte: ${esc(A.fonte)}.</div>`:''}`;
+}
+function avBind(dr,c){
+  const P=(c.avaliacao&&c.avaliacao.provas)||[];
+  const calc=()=>{ const v={}; let all=true; dr.querySelectorAll('[data-avsim]').forEach(i=>{ const n=parseFloat(String(i.value).replace(',','.')); if(isNaN(n)) all=false; else v[i.dataset.avsim]=Math.max(0,Math.min(10,n)) });
+    const out=dr.querySelector('#avSimOut'); if(!out) return; if(!all){ out.className='av-simout'; out.textContent='Digite as quatro notas (0 a 10) para simular a nota final.'; return }
+    const tot=P.reduce((s,p)=>s+p.peso,0); const nf=Math.floor(100*P.reduce((s,p)=>s+p.peso*v[p.id],0)/tot)/100;
+    const falhas=P.filter(p=>p.minimo!=null&&v[p.id]<p.minimo).map(p=>`${p.id} abaixo de ${avNum(p.minimo)}`); const mf=(c.avaliacao.minimos||{}).final; if(mf!=null&&nf<mf) falhas.push('média abaixo de '+avNum(mf));
+    out.className='av-simout '+(falhas.length?'bad':'ok'); out.innerHTML=`<b>${avNum(nf)}</b><span>${falhas.length?'Não habilitado: '+esc(falhas.join('; ')):'Habilitado'}</span>` };
+  dr.querySelectorAll('[data-avsim]').forEach(i=>i.oninput=calc);
+  dr.querySelectorAll('[data-avchk]').forEach(b=>b.onchange=()=>{ const [di,ci]=b.dataset.avchk.split('|').map(Number); const n=clone(c); const d=n.avaliacao&&n.avaliacao.documentos[di]; if(d&&d.check&&d.check[ci]){ d.check[ci].feito=b.checked; saveItem(n) } });
+  dr.querySelectorAll('[data-avcv]').forEach(b=>b.onchange=()=>{ const i=Number(b.dataset.avcv); const n=clone(c); const x=n.avaliacao&&n.avaliacao.curriculo[i]; if(x){ x.feito=b.checked; saveItem(n) } });
+}
 function refSheet(c){
   const C=c.conteudo||[]; if(!C.length) return `<section class="card sec"><div class="muted">Este concurso ainda não tem conteúdo programático cadastrado. Quando o edital sair, envie o PDF no chat para eu organizar os tópicos e as referências aqui.</div></section>`;
   let ne=0, ns=0, nt=0; C.forEach(b=>(b.topicos||[]).forEach(t=>{ nt++; (t.refs||[]).forEach(r=>r.tipo==='edital'?ne++:ns++) }));
@@ -2335,9 +2433,9 @@ function renderDrawer(c){
         ${links}
       </div>
       ${cnt.length?`<div class="countbig">${cnt.map(x=>`<div><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('')}</div>`:''}
-      <div class="dtabs">${[['geral','Visão geral'],['refs','Conteúdo e referências'],['bib','Bibliografia'],['quest','Questões']].map(([k,l])=>`<button data-dtab="${k}" class="${drawerTab===k?'on':''}">${l}${k==='refs'&&c.conteudo&&c.conteudo.length?` <small>${topicStats(c).t}</small>`:k==='bib'&&c.conteudo&&c.conteudo.length?` <small>${biblio(c).length}</small>`:''}</button>`).join('')}</div>
+      <div class="dtabs">${[['geral','Visão geral'],...(c.avaliacao?[['aval','Avaliação']]:[]),['refs','Conteúdo e referências'],['bib','Bibliografia'],['quest','Questões']].map(([k,l])=>`<button data-dtab="${k}" class="${drawerTab===k?'on':''}">${l}${k==='refs'&&c.conteudo&&c.conteudo.length?` <small>${topicStats(c).t}</small>`:k==='bib'&&c.conteudo&&c.conteudo.length?` <small>${biblio(c).length}</small>`:''}</button>`).join('')}</div>
     </div>
-    ${drawerTab==='refs'?`<div class="dbody">${refSheet(c)}</div>`:drawerTab==='bib'?`<div class="dbody">${biblioSheet(c)}</div>`:drawerTab==='quest'?`<div class="dbody">${qSheet(c)}</div>`:''}
+    ${drawerTab==='aval'?`<div class="dbody">${avSheet(c)}</div>`:''}${drawerTab==='refs'?`<div class="dbody">${refSheet(c)}</div>`:drawerTab==='bib'?`<div class="dbody">${biblioSheet(c)}</div>`:drawerTab==='quest'?`<div class="dbody">${qSheet(c)}</div>`:''}
     <div class="dbody" ${drawerTab!=='geral'?'style="display:none"':''}>
       ${facts?`<section class="card sec"><h4>Informações</h4><div class="facts">${facts}</div></section>`:''}
       <section class="card sec"><h4>Cronograma <span class="muted" style="text-transform:none;letter-spacing:0;font-weight:500">marque o que já foi feito</span></h4><div class="tl">${tl||'<div class="muted">Nenhuma data cadastrada. Use “Editar” para adicionar.</div>'}</div></section>
@@ -2359,6 +2457,7 @@ function renderDrawer(c){
   $('#stSel').onchange=e=>{ const n=clone(c); n.status=e.target.value; saveItem(n); toast('Status atualizado') };
   $('#prSel').onchange=e=>{ const n=clone(c); n.prioridade=e.target.value; saveItem(n) };
   dr.querySelectorAll('[data-etgo]').forEach(a=>a.onclick=e=>{ e.preventDefault(); const el=dr.querySelector('#et'+a.dataset.etgo); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}) });
+  avBind(dr,c);
   dr.querySelectorAll('[data-etchk]').forEach(b=>b.onchange=()=>{ const [ei,ci]=b.dataset.etchk.split('|').map(Number); const n=clone(c); if(n.etapas[ei]&&n.etapas[ei].check&&n.etapas[ei].check[ci]){ n.etapas[ei].check[ci].feito=b.checked; saveItem(n) } });
   dr.querySelectorAll('[data-etplan]').forEach(b=>b.onchange=()=>{ const [ei,ci]=b.dataset.etplan.split('|').map(Number); const n=clone(c); if(n.etapas[ei]&&n.etapas[ei].plano&&n.etapas[ei].plano[ci]){ n.etapas[ei].plano[ci].feito=b.checked; saveItem(n) } });
   dr.querySelectorAll('[data-dtab]').forEach(b=>b.onclick=()=>{ drawerTab=b.dataset.dtab; dr.scrollTop=0; renderDrawer(c); layer.querySelector('.drawer').scrollTop=0 });
